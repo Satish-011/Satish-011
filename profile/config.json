@@ -1,0 +1,38 @@
+{
+  "username": "Satish-011",
+  "name": "Satish Kumar",
+  "display": "SATISH",
+  "role": "Backend developer",
+  "subtitle": "CSE at IIIT Bhagalpur / India",
+  "status": "Open to SDE internships",
+  "about": [
+    ["Built interview sharing for CampusNex.", "Dec 2026"],
+    ["Built a ledger API for transfers and balance history.", "Oct 2026"],
+    ["Added video uploads and playlists to Vidndia.", "Jul 2026"],
+    ["Started my B.Tech in CSE at IIIT Bhagalpur.", "Aug 2024"]
+  ],
+  "stack": [
+    ["Node.js","Nodedotjs"],["Express","Express"],["PostgreSQL","Postgresql"],["MongoDB","Mongodb"],
+    ["Redis","Redis"],["Docker","Docker"],["Drizzle","Drizzle"],["Zod","Zod"],
+    ["C++","Cplusplus"],["JavaScript","Javascript"],["TypeScript","Typescript"],["React","React"],
+    ["Next.js","Nextdotjs"],["Git","Git"],["BullMQ","Queue"],["Prisma","Prisma"]
+  ],
+  "projects": [
+    {"name":"CampusNex", "repo":"CampusNexs", "description":"Students share interview questions and experiences with their classmates.", "language":"JavaScript", "tags":["PostgreSQL","Drizzle","Zod"]},
+    {"name":"Backend Ledger", "repo":"Backend-ledger", "description":"A transfer API that records debits and credits in one transaction.", "language":"JavaScript", "tags":["MongoDB","Redis","BullMQ"]},
+    {"name":"Vidndia", "repo":"Vidndia", "description":"A video API for uploads, playlists, comments and subscriptions.", "language":"JavaScript", "tags":["Express","JWT","Cloudinary"]},
+    {"name":"Solrise", "repo":"Solrise", "description":"A Codeforces dashboard for tracking contest ratings and practice streaks.", "language":"TypeScript", "tags":["Codeforces","Analytics"]}
+  ],
+  "links": [
+    ["GitHub","Github","https://github.com/Satish-011"],
+    ["LinkedIn","Linkedin","https://www.linkedin.com/in/satish-kumar-a48729324/"],
+    ["Codeforces","Codeforces","https://codeforces.com/profile/Spectacles_01"],
+    ["CodeChef","Codechef","https://www.codechef.com/users/spectacles_01"],
+    ["LeetCode","Leetcode","https://leetcode.com/u/gangmonk/"],
+    ["Portfolio","Web","https://github.com/Satish-011/Portfolio"]
+  ],
+  "colors": {
+    "dark": {"bg":"#140a0c","panel":"#211114","edge":"#3f2026","text":"#fff5ec","muted":"#c8a4a6","accent":"#ff545a","strong":"#ff343d","shade":["#31171b","#681d26","#a62432","#e43540","#ff6569"],"portrait":["#311016","#60131d","#ad1e2d","#e32b38","#ff5359","#ff8680","#ffbeb0"]},
+    "light": {"bg":"#fff7f1","panel":"#f8eae4","edge":"#edd1c9","text":"#301519","muted":"#785052","accent":"#b71828","strong":"#d21c2b","shade":["#f5e1dc","#ffb7ad","#fa7068","#dd303e","#a70e1e"],"portrait":["#410a10","#740813","#9b1420","#c62330","#ec4a4a","#fa786c","#ffad99"]}
+  }
+}

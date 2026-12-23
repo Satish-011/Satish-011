@@ -1,71 +1,50 @@
-<div align="center">
-
-<img src="assets/desk.svg" width="440" alt="Satish Kumar at his desk with a sleeping cat">
-
-<h1>Satish Kumar</h1>
-
-<p>
-  <a href="mailto:satish.240101236@iiitbh.ac.in"><img alt="email" src="https://img.shields.io/badge/email-0d0d0d?style=flat-square&logo=gmail&logoColor=ff4500"></a>
-  <a href="https://github.com/Satish-011"><img alt="github" src="https://img.shields.io/badge/github-0d0d0d?style=flat-square&logo=github&logoColor=ff4500"></a>
-  <a href="https://www.linkedin.com/in/satish-kumar-a48729324/"><img alt="linkedin" src="https://img.shields.io/badge/linkedin-0d0d0d?style=flat-square&logo=linkedin&logoColor=ff4500"></a>
-</p>
-
-</div>
-
-<h3 align="center">about</h3>
-
-```js
-const satish = {
-  college: "IIIT Bhagalpur",
-  degree: "B.Tech CSE, 2024–2028",
-  focus: ["MERN stack", "competitive programming"],
-  lead: "PYC, the Programming and Youth Club",
-  learning: ["advanced Node.js", "Express architecture", "DSA"],
-  openTo: "SDE internships",
-};
-```
-
-<h3 align="center">stack</h3>
-
 <p align="center">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0d0d0d?style=flat-square&logo=cplusplus&logoColor=ff4500">
-  <img alt="C" src="https://img.shields.io/badge/C-0d0d0d?style=flat-square&logo=c&logoColor=ff4500">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=ff4500">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=ff4500">
-  <img alt="React" src="https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ff4500">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&logo=nextdotjs&logoColor=ff4500">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0d0d0d?style=flat-square&logo=nodedotjs&logoColor=ff4500">
-  <img alt="Express" src="https://img.shields.io/badge/Express-0d0d0d?style=flat-square&logo=express&logoColor=ff4500">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0d0d0d?style=flat-square&logo=mongodb&logoColor=ff4500">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=ff4500">
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-0d0d0d?style=flat-square&logo=redis&logoColor=ff4500">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=ff4500">
-</p>
-
-<h3 align="center">ratings</h3>
-
-<p align="center">
-  <a href="https://codeforces.com/profile/Spectacles_01"><img alt="Codeforces @Spectacles_01" src="https://img.shields.io/badge/codeforces-1277-ff4500?style=flat-square&logo=codeforces&logoColor=ff4500&labelColor=0d0d0d"></a>
-  <a href="https://www.codechef.com/users/spectacles_01"><img alt="CodeChef @spectacles_01" src="https://img.shields.io/badge/codechef-1612-ff4500?style=flat-square&logo=codechef&logoColor=ff4500&labelColor=0d0d0d"></a>
-  <a href="https://leetcode.com/u/gangmonk"><img alt="LeetCode @gangmonk" src="https://img.shields.io/badge/leetcode-1702-ff4500?style=flat-square&logo=leetcode&logoColor=ff4500&labelColor=0d0d0d"></a>
-</p>
-
-<h3 align="center">projects</h3>
-
-| project | what it does | stack |
-| :-- | :-- | :-- |
-| [Banking & Ledger API](https://github.com/Satish-011/Backend-ledger) | Banking backend with ACID transactions, custom sliding-window rate limiting and automated Redis caching | Node.js, Express, MongoDB, Redis, Docker, BullMQ |
-<h3 align="center">stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Satish-011&show_icons=true&theme=transparent&hide_border=true&icon_color=ff4500&text_color=ffb380&title_color=ff4500" width="48%"/>
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Satish-011&theme=dark&hide_border=true&currStreakLabel=ff4500&ring=ff4500&fire=ff4500&sideNums=ffb380&sideLabels=ff4500&background=0d0d0d" width="48%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Satish Kumar | Backend developer | CSE at IIIT Bhagalpur / India | Open to SDE internships" width="100%"></picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Satish-011&bg_color=0d0d0d&color=ff4500&line=ff4500&point=ff9966&area=true&hide_border=true" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Built interview sharing for CampusNex. Built a ledger API for transfers and balance history. Added video uploads and playlists to Vidndia. Started my B.Tech in CSE at IIIT Bhagalpur." width="100%"></picture>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Satish-011/Satish-011/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Stack: Node.js, Express, PostgreSQL, MongoDB, Redis, Docker, Drizzle, Zod, C++, JavaScript, TypeScript, React, Next.js, Git, BullMQ, Prisma" width="100%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="132 commits, 0 pull requests and 0 issues over 365 days. 1 star, 15 original public repositories." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="JavaScript 48.7%, TypeScript 44.0%, CSS 6.2%, HTML 0.7%, Python 0.4%" width="49%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" alt="135 contributions through 2026-12-23. Current streak 1 day. Longest 13 days." width="100%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Selected projects" width="100%"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/Satish-011/CampusNexs"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="CampusNex | Students share interview questions and experiences with their classmates." width="49%"></picture></a>
+<a href="https://github.com/Satish-011/Backend-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="Backend Ledger | A transfer API that records debits and credits in one transaction." width="49%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Satish-011/Vidndia"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="Vidndia | A video API for uploads, playlists, comments and subscriptions." width="49%"></picture></a>
+<a href="https://github.com/Satish-011/Solrise"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Solrise | A Codeforces dashboard for tracking contest ratings and practice streaks." width="49%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Satish-011"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub" width="32%"></picture></a>
+<a href="https://www.linkedin.com/in/satish-kumar-a48729324/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn" width="32%"></picture></a>
+<a href="https://codeforces.com/profile/Spectacles_01"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Codeforces" width="32%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://www.codechef.com/users/spectacles_01"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="CodeChef" width="32%"></picture></a>
+<a href="https://leetcode.com/u/gangmonk/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg"><img src="profile/cards/link-5-light.svg" alt="LeetCode" width="32%"></picture></a>
+<a href="https://github.com/Satish-011/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-6-dark.svg"><img src="profile/cards/link-6-light.svg" alt="Portfolio" width="32%"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main. Everything up-to-date." width="100%"></picture>
 </p>
