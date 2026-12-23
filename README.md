@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="132 commits, 0 pull requests and 0 issues over 365 days. 1 star, 15 original public repositories." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="JavaScript 48.7%, TypeScript 44.0%, CSS 6.2%, HTML 0.7%, Python 0.4%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="123 commits, 0 pull requests and 0 issues over 365 days. 1 star, 15 original public repositories." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="JavaScript 51.6%, TypeScript 41.5%, CSS 5.9%, HTML 0.7%, Python 0.3%" width="49%"></picture>
 </p>
 
 <p align="center">
