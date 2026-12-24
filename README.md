@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="123 commits, 0 pull requests and 0 issues over 365 days. 1 star, 15 original public repositories." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="JavaScript 51.6%, TypeScript 41.5%, CSS 5.9%, HTML 0.7%, Python 0.3%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="129 commits, 0 pull requests and 0 issues over 365 days. 1 star, 15 original public repositories." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="JavaScript 52.0%, TypeScript 41.1%, CSS 5.8%, HTML 0.7%, Python 0.3%" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" alt="135 contributions through 2026-12-23. Current streak 1 day. Longest 13 days." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" alt="140 contributions through 2026-12-24. Current streak 2 days. Longest 13 days." width="100%"></picture>
 </p>
 
 <p align="center">
