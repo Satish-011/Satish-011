@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" alt="147 contributions through 2026-12-31. Current streak 1 day. Longest 13 days." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" alt="147 contributions through 2027-01-01. Current streak 1 day. Longest 13 days." width="100%"></picture>
 </p>
 
 <p align="center">
